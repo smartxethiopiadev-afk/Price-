@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="am" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Ethio Concept Center — Pricing & Packages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --surface-soft: #f8fafc;
+  --text: #0f172a;
+  --text-sub: #475569;
+  --border: #e2e8f0;
+  --primary: #0284c7;
+  --primary-light: #00bfff;
+  --emerald: #10b981;
+  --amber: #f59e0b;
+  --danger: #ef4444;
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+html[data-theme="dark"] {
+  --bg: #0b132b;
+  --surface: #1e293b;
+  --surface-soft: #0f172a;
+  --text: #f8fafc;
+  --text-sub: #94a3b8;
+  --border: #334155;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Noto Sans Ethiopic', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  padding-bottom: 36px;
+}
+
+/* Top Sticky Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.topbar-inner {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.brand-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff;
+  font-weight: 900;
+  font-size: 13px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-name {
+  font-size: 13.5px;
+  font-weight: 900;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-sub {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.lang-globe {
+  font-size: 13px;
+  padding: 0 4px;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-sub);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 5px 7px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.lang-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  font-size: 16px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+/* Layout */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 14px 14px 20px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0d2353 0%, #0284c7 60%, #10b981 120%);
+  color: #ffffff;
+  border-radius: 22px;
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: 0 12px 26px rgba(2, 132, 199, 0.25);
+  margin-bottom: 18px;
+}
+
+.hero-pill {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.hero p {
+  font-size: 12.5px;
+  opacity: 0.94;
+}
+
+/* Sections */
+.section-block {
+  margin-bottom: 18px;
+}
+
+.section-label {
+  font-size: 13px;
+  font-weight: 900;
+  margin-bottom: 9px;
+  color: var(--text);
+}
+
+/* Grade Grid */
+.grade-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.grade-pill {
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 10px 4px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.grade-pill.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(2, 132, 199, 0.28);
+}
+
+.grade-note {
+  margin-top: 7px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-sub);
+}
+
+/* Period Tabs */
+.period-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.period-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: var(--text-sub);
+  font-family: inherit;
+  padding: 9px 6px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  transition: all 0.2s ease;
+}
+
+.period-btn span {
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.period-btn small {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.period-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.save-badge {
+  position: absolute;
+  top: -8px;
+  right: 6px;
+  background: var(--emerald);
+  color: #fff;
+  font-size: 9.5px !important;
+  font-weight: 900 !important;
+  padding: 2px 6px;
+  border-radius: 999px;
+  box-shadow: 0 3px 8px rgba(16, 185, 129, 0.35);
+}
+
+/* Plan Cards */
+.cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.plan-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.plan-card.featured {
+  border: 2px solid var(--emerald);
+  background: linear-gradient(180deg, var(--surface) 0%, rgba(16, 185, 129, 0.08) 100%);
+}
+
+.popular-ribbon {
+  display: inline-block;
+  background: var(--emerald);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 900;
+  padding: 4px 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.plan-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.plan-head h2 {
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.plan-sub {
+  font-size: 12px;
+  color: var(--text-sub);
+  margin-top: 2px;
+}
+
+.discount-chip {
+  background: rgba(16, 185, 129, 0.16);
+  color: var(--emerald);
+  font-size: 11px;
+  font-weight: 900;
+  padding: 4px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.discount-chip.secondary {
+  background: rgba(2, 132, 199, 0.14);
+  color: var(--primary);
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 12px 0 6px;
+  flex-wrap: wrap;
+}
+
+.old-price {
+  color: var(--danger);
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  opacity: 0.85;
+}
+
+.new-price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.new-price .amount {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--text);
+  line-height: 1;
+}
+
+.plan-card.featured .new-price .amount {
+  color: var(--emerald);
+}
+
+.new-price .currency {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.new-price .per {
+  font-size: 12px;
+  color: var(--text-sub);
+  font-weight: 700;
+}
+
+.savings-banner {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--emerald);
+  margin-bottom: 8px;
+}
+
+.features {
+  list-style: none;
+  margin-top: 10px;
+  background: var(--surface-soft);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Flexible Mini Cards */
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.mini-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 13px;
+  box-shadow: var(--shadow);
+}
+
+.mini-card.highlight-exam {
+  border-color: rgba(2, 132, 199, 0.45);
+}
+
+.mini-card.free-card {
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.mini-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.mini-tag {
+  background: rgba(2, 132, 199, 0.14);
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 900;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.mini-tag.free {
+  background: rgba(16, 185, 129, 0.16);
+  color: var(--emerald);
+}
+
+.mini-old {
+  color: var(--danger);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: line-through;
+}
+
+.mini-card h3 {
+  font-size: 13.5px;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+.mini-price {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.mini-card.free-card .mini-price {
+  color: var(--emerald);
+}
+
+.mini-price small {
+  font-size: 11px;
+  color: var(--text-sub);
+  font-weight: 700;
+}
+
+.mini-card p {
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+/* Bank Cards */
+.bank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bank-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: var(--shadow);
+}
+
+.bank-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.bank-badge {
+  width: 52px;
+  height: 44px;
+  border-radius: 12px;
+  font-weight: 900;
+  font-size: 12px;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.telebirr-badge { background: linear-gradient(135deg, #00a651, #0284c7); }
+.cbe-badge { background: linear-gradient(135deg, #7c3aed, #4c1d95); }
+.boa-badge { background: linear-gradient(135deg, #d97706, #92400e); }
+
+.bank-title {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-sub);
+}
+
+.bank-account {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  color: var(--text);
+}
+
+.bank-owner {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.copy-btn {
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 9px 14px;
+  border-radius: 11px;
+  cursor: pointer;
+  flex-shrink: 0;
+  min-height: 38px;
+}
+
+.copy-btn.copied {
+  background: var(--emerald);
+}
+
+/* Guide Card */
+.guide-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.guide-card h3 {
+  font-size: 15px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.guide-steps {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--text-sub);
+  margin-bottom: 14px;
+}
+
+.guide-steps strong {
+  color: var(--text);
+}
+
+.tg-support-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  background: #0088cc;
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(90px);
+  background: #0f172a;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 12.5px;
+  font-weight: 800;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: all 0.25s ease;
+  z-index: 100;
+  white-space: nowrap;
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+  </style>
+</head>
+<body>
+  <!-- Sticky Top App Controls -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">EC</div>
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brand_name">ኢትዮ ኮንሰፕት ሴንተር</span>
+          <span class="brand-sub" data-i18n="brand_sub">9ኛ – 12ኛ ክፍል</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <!-- 3-Language Switcher (Amharic Default / English / Afaan Oromo) -->
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <span class="lang-globe" aria-hidden="true">🌐</span>
+          <button type="button" class="lang-btn active" data-lang="am">አማ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="om">ORO</button>
+        </div>
+
+        <!-- Dark / Light Mode Toggle -->
+        <button
+          type="button"
+          id="themeToggle"
+          class="icon-btn"
+          aria-label="Toggle Dark Mode"
+          title="Dark / Light Mode"
+        >
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="hero-pill" data-i18n="hero_pill">🎉 የመክፈቻ ልዩ ቅናሽ • LAUNCH OFFER</div>
+      <h1 data-i18n="hero_title">ትምህርትዎን በተመጣጣኝ ዋጋ ይክፈቱ</h1>
+      <p data-i18n="hero_desc">
+        ምዕራፍ 1 (Unit 1) ሁልጊዜ ነፃ ነው! ለክፍልዎ የሚስማማውን ፓኬጅ ይምረጡ እና ያለገደብ ያጥኑ።
+      </p>
+    </section>
+
+    <!-- Grade Selector -->
+    <section class="section-block">
+      <div class="section-label" data-i18n="select_grade_label">1. ክፍልዎን ይምረጡ (Grade)</div>
+      <div class="grade-grid" id="gradeSelector">
+        <button type="button" class="grade-pill active" data-grade="9" data-i18n="grade_9">9ኛ ክፍል</button>
+        <button type="button" class="grade-pill" data-grade="10" data-i18n="grade_10">10ኛ ክፍል</button>
+        <button type="button" class="grade-pill" data-grade="11" data-i18n="grade_11">11ኛ ክፍል</button>
+        <button type="button" class="grade-pill" data-grade="12" data-i18n="grade_12">12ኛ ክፍል</button>
+      </div>
+      <p class="grade-note" id="gradeNote"></p>
+    </section>
+
+    <!-- Billing Period Toggle -->
+    <section class="section-block">
+      <div class="section-label" data-i18n="select_period_label">2. የቆይታ ጊዜ ይምረጡ (Duration)</div>
+      <div class="period-tabs" id="periodTabs">
+        <button type="button" class="period-btn" data-period="weekly">
+          <span data-i18n="period_weekly">ሳምንታዊ</span>
+          <small data-i18n="days_7">7 ቀን</small>
+        </button>
+        <button type="button" class="period-btn active" data-period="monthly">
+          <span data-i18n="period_monthly">ወርሃዊ</span>
+          <small data-i18n="days_30">30 ቀን</small>
+        </button>
+        <button type="button" class="period-btn" data-period="yearly">
+          <span class="save-badge" data-i18n="save_badge">-33%</span>
+          <span data-i18n="period_yearly">ዓመታዊ</span>
+          <small data-i18n="days_365">365 ቀን</small>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main 3 Packages (Full Access, Notes Only, Questions Only) -->
+    <section class="cards-stack">
+      <!-- Featured: Full Access -->
+      <article class="plan-card featured" data-plan="full">
+        <div class="popular-ribbon" data-i18n="popular_tag">⭐ ተመራጭ (MOST POPULAR)</div>
+        <div class="plan-head">
+          <div>
+            <h2 data-i18n="plan_full_title">ሙሉ አገልግሎት (Full Access)</h2>
+            <p class="plan-sub" data-i18n="plan_full_sub">ሁሉንም ትምህርቶች፣ ማስታወሻዎች፣ ቪዲዮ እና ፈተናዎች</p>
+          </div>
+          <span class="discount-chip" id="fullDiscountChip">-34%</span>
+        </div>
+
+        <div class="price-row">
+          <del class="old-price" id="fullOldPrice">149 ETB</del>
+          <div class="new-price">
+            <span class="amount" id="fullNewPrice">99</span>
+            <span class="currency" data-i18n="etb">ብር</span>
+            <span class="per" id="fullPerLabel">/ 30 ቀን</span>
+          </div>
+        </div>
+        <div class="savings-banner" id="fullSavingsNote"></div>
+
+        <ul class="features">
+          <li data-i18n="f_all_subjects">✓ በተመረጠው ክፍል ውስጥ ያሉ ሁሉም ትምህርቶች</li>
+          <li data-i18n="f_notes_videos">✓ ሁሉም Short Note PDF እና የቪዲዮ ትምህርቶች</li>
+          <li data-i18n="f_quizzes_offline">✓ ሁሉም ልምምድ፣ ፈተናዎች እና Offline ማውረድ</li>
+        </ul>
+      </article>
+
+      <!-- Questions Only -->
+      <article class="plan-card" data-plan="questions">
+        <div class="plan-head">
+          <div>
+            <h2 data-i18n="plan_quiz_title">ጥያቄዎች ብቻ (Questions Only)</h2>
+            <p class="plan-sub" data-i18n="plan_quiz_sub">Practice Mode፣ Unit Exams እና ማብራሪያዎች</p>
+          </div>
+          <span class="discount-chip secondary" id="quizDiscountChip">-31%</span>
+        </div>
+
+        <div class="price-row">
+          <del class="old-price" id="quizOldPrice">85 ETB</del>
+          <div class="new-price">
+            <span class="amount" id="quizNewPrice">59</span>
+            <span class="currency" data-i18n="etb">ብር</span>
+            <span class="per" id="quizPerLabel">/ 30 ቀን</span>
+          </div>
+        </div>
+
+        <ul class="features">
+          <li data-i18n="q_feat_1">✓ Multiple Choice, True/False እና Blank Space</li>
+          <li data-i18n="q_feat_2">✓ የምዕራፍ ፈተናዎች (Exam Mode) ከዝርዝር መልስ ጋር</li>
+        </ul>
+      </article>
+
+      <!-- Notes Only -->
+      <article class="plan-card" data-plan="notes">
+        <div class="plan-head">
+          <div>
+            <h2 data-i18n="plan_notes_title">ማስታወሻ ብቻ (Notes Only)</h2>
+            <p class="plan-sub" data-i18n="plan_notes_sub">አጫጭር የጥናት PDF ማስታወሻዎች እና ፎርሙላዎች</p>
+          </div>
+          <span class="discount-chip secondary" id="notesDiscountChip">-31%</span>
+        </div>
+
+        <div class="price-row">
+          <del class="old-price" id="notesOldPrice">65 ETB</del>
+          <div class="new-price">
+            <span class="amount" id="notesNewPrice">45</span>
+            <span class="currency" data-i18n="etb">ብር</span>
+            <span class="per" id="notesPerLabel">/ 30 ቀን</span>
+          </div>
+        </div>
+
+        <ul class="features">
+          <li data-i18n="n_feat_1">✓ ሁሉም የምዕራፍ Short Note PDFs</li>
+          <li data-i18n="n_feat_2">✓ በ Offline አውርዶ በNight Mode ማንበብ</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Extra Flexible Options (One Subject, One Unit, Exam Prep, Free) -->
+    <section class="section-block">
+      <div class="section-label" data-i18n="other_options_label">ተጨማሪ አማራጭ ፓኬጆች (Flexible Options)</div>
+      <div class="mini-grid">
+        <div class="mini-card">
+          <div class="mini-top">
+            <span class="mini-tag" data-i18n="opt_subject_tag">1 ትምህርት</span>
+            <del class="mini-old">40 ETB</del>
+          </div>
+          <h3 data-i18n="opt_subject_title">One Subject</h3>
+          <div class="mini-price">25 <small data-i18n="etb_30d">ብር / 30 ቀን</small></div>
+          <p data-i18n="opt_subject_desc">በመረጡት ክፍል 1 የትምህርት ዓይነት ሙሉ</p>
+        </div>
+
+        <div class="mini-card">
+          <div class="mini-top">
+            <span class="mini-tag" data-i18n="opt_unit_tag">1 ምዕራፍ</span>
+            <del class="mini-old">20 ETB</del>
+          </div>
+          <h3 data-i18n="opt_unit_title">One Unit</h3>
+          <div class="mini-price">10 <small data-i18n="etb_once">ብር (አንዴ)</small></div>
+          <p data-i18n="opt_unit_desc">ለተመረጠ 1 ምዕራፍ (Unit) ብቻ</p>
+        </div>
+
+        <div class="mini-card highlight-exam">
+          <div class="mini-top">
+            <span class="mini-tag exam" data-i18n="opt_exam_tag">ማትሪክ 12</span>
+            <del class="mini-old">79 ETB</del>
+          </div>
+          <h3 data-i18n="opt_exam_title">Exam Prep Pass</h3>
+          <div class="mini-price">49 <small data-i18n="etb_30d">ብር / 30 ቀን</small></div>
+          <p data-i18n="opt_exam_desc">የ12ኛ ክፍል Natural / Social ፈተናዎች</p>
+        </div>
+
+        <div class="mini-card free-card">
+          <div class="mini-top">
+            <span class="mini-tag free" data-i18n="opt_free_tag">ነፃ ሙከራ</span>
+          </div>
+          <h3 data-i18n="opt_free_title">Free Starter</h3>
+          <div class="mini-price">0 <small data-i18n="etb">ብር</small></div>
+          <p data-i18n="opt_free_desc">ምዕራፍ 1 ማስታወሻ፣ ቪዲዮ እና ጥያቄዎች</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Payment Accounts Section (1-Tap Copy) -->
+    <section class="section-block" id="paymentSection">
+      <div class="section-label" data-i18n="payment_accounts_label">💳 የክፍያ አካውንቶች (ይንኩና Copy ያድርጉ)</div>
+
+      <div class="bank-list">
+        <!-- Telebirr -->
+        <div class="bank-card telebirr">
+          <div class="bank-info">
+            <div class="bank-badge telebirr-badge">telebirr</div>
+            <div>
+              <div class="bank-title" data-i18n="telebirr_name">ቴሌብር (Telebirr)</div>
+              <div class="bank-account" id="accTelebirr">0991185424</div>
+              <div class="bank-owner">Eyuel Tesfalem</div>
+            </div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="0991185424" data-i18n="copy_btn">Copy</button>
+        </div>
+
+        <!-- CBE -->
+        <div class="bank-card cbe">
+          <div class="bank-info">
+            <div class="bank-badge cbe-badge">CBE</div>
+            <div>
+              <div class="bank-title" data-i18n="cbe_name">የኢትዮጵያ ንግድ ባንክ (CBE)</div>
+              <div class="bank-account" id="accCbe">1000618314565</div>
+              <div class="bank-owner">Eyuel Tesfalem</div>
+            </div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="1000618314565" data-i18n="copy_btn">Copy</button>
+        </div>
+
+        <!-- BOA -->
+        <div class="bank-card boa">
+          <div class="bank-info">
+            <div class="bank-badge boa-badge">BOA</div>
+            <div>
+              <div class="bank-title" data-i18n="boa_name">አቢሲኒያ ባንክ (Bank of Abyssinia)</div>
+              <div class="bank-account" id="accBoa">223793077</div>
+              <div class="bank-owner">Eyuel Tesfalem</div>
+            </div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="223793077" data-i18n="copy_btn">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Activate Steps -->
+    <section class="guide-card">
+      <h3 data-i18n="guide_title">🚀 ከከፈሉ በኋላ እንዴት ያስከፍታሉ?</h3>
+      <ol class="guide-steps">
+        <li data-i18n="step_1">ከላይ ካሉት አካውንቶች በአንዱ ክፍያውን ይፈጽሙና የደረሰኝ ፎቶ (Screenshot) ያንሱ።</li>
+        <li data-i18n="step_2">መተግበሪያው ውስጥ <strong>Account → Upload Receipt</strong> በመግባት ደረሰኙን ይላኩ።</li>
+        <li data-i18n="step_3">አድሚኑ እንዳጸደቀው <strong>"🚀 Start Your Package"</strong> የሚለውን ቁልፍ ሲነኩ ፓኬጁ ይጀምራል!</li>
+      </ol>
+      <a href="https://t.me/Ethioconcept_centerteam" class="tg-support-btn" data-i18n="tg_support_btn">
+        📩 በቴሌግራም እርዳታ ያግኙ (@Ethioconcept_centerteam)
+      </a>
+    </section>
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    
+    (function () {
+  const PRICING = {
+    full: {
+      weekly: { old: 50, price: 35, discount: '-30%' },
+      monthly: { old: 149, price: 99, discount: '-34%' },
+      yearly: { old: 999, price: 799, discount: '-33%' },
+    },
+    questions: {
+      weekly: { old: 30, price: 20, discount: '-33%' },
+      monthly: { old: 85, price: 59, discount: '-31%' },
+      yearly: { old: 649, price: 449, discount: '-31%' },
+    },
+    notes: {
+      weekly: { old: 25, price: 15, discount: '-40%' },
+      monthly: { old: 65, price: 45, discount: '-31%' },
+      yearly: { old: 499, price: 349, discount: '-30%' },
+    },
+  };
+
+  const I18N = {
+    am: {
+      brand_name: 'ኢትዮ ኮንሰፕት ሴንተር',
+      brand_sub: '9ኛ – 12ኛ ክፍል',
+      hero_pill: '🎉 የመክፈቻ ልዩ ቅናሽ • LAUNCH OFFER',
+      hero_title: 'ትምህርትዎን በተመጣጣኝ ዋጋ ይክፈቱ',
+      hero_desc: 'ምዕራፍ 1 (Unit 1) ሁልጊዜ ነፃ ነው! ለክፍልዎ የሚስማማውን ፓኬጅ ይምረጡ እና ያለገደብ ያጥኑ።',
+      select_grade_label: '1. ክፍልዎን ይምረጡ (Grade)',
+      grade_9: '9ኛ ክፍል',
+      grade_10: '10ኛ ክፍል',
+      grade_11: '11ኛ ክፍል',
+      grade_12: '12ኛ ክፍል',
+      grade_note_tpl: '* የ{g}ኛ ክፍል ፓኬጅ በ{g}ኛ ክፍል ውስጥ ያሉ ሁሉንም የትምህርት ዓይነቶች ብቻ ይከፍታል።',
+      select_period_label: '2. የቆይታ ጊዜ ይምረጡ (Duration)',
+      period_weekly: 'ሳምንታዊ',
+      period_monthly: 'ወርሃዊ',
+      period_yearly: 'ዓመታዊ',
+      days_7: '7 ቀን',
+      days_30: '30 ቀን',
+      days_365: '365 ቀን',
+      save_badge: '-33%',
+      popular_tag: '⭐ ተመራጭ (MOST POPULAR)',
+      plan_full_title: 'ሙሉ አገልግሎት (Full Access)',
+      plan_full_sub: 'ሁሉንም ትምህርቶች፣ ማስታወሻዎች፣ ቪዲዮ እና ፈተናዎች',
+      plan_quiz_title: 'ጥያቄዎች ብቻ (Questions Only)',
+      plan_quiz_sub: 'Practice Mode፣ Unit Exams እና ማብራሪያዎች',
+      plan_notes_title: 'ማስታወሻ ብቻ (Notes Only)',
+      plan_notes_sub: 'አጫጭር የጥናት PDF ማስታወሻዎች እና ፎርሙላዎች',
+      etb: 'ብር',
+      per_weekly: '/ 7 ቀን',
+      per_monthly: '/ 30 ቀን',
+      per_yearly: '/ 365 ቀን',
+      yearly_savings: '💰 በዓመታዊ ፓኬጅ 389 ብር (33%) ይቆጥባሉ! (12 × 99 = 1,188 ብር ነበር)',
+      f_all_subjects: '✓ በተመረጠው ክፍል ውስጥ ያሉ ሁሉም ትምህርቶች',
+      f_notes_videos: '✓ ሁሉም Short Note PDF እና የቪዲዮ ትምህርቶች',
+      f_quizzes_offline: '✓ ሁሉም ልምምድ፣ ፈተናዎች እና Offline ማውረድ',
+      q_feat_1: '✓ Multiple Choice, True/False እና Blank Space',
+      q_feat_2: '✓ የምዕራፍ ፈተናዎች (Exam Mode) ከዝርዝር መልስ ጋር',
+      n_feat_1: '✓ ሁሉም የምዕራፍ Short Note PDFs',
+      n_feat_2: '✓ በ Offline አውርዶ በNight Mode ማንበብ',
+      other_options_label: 'ተጨማሪ አማራጭ ፓኬጆች (Flexible Options)',
+      opt_subject_tag: '1 ትምህርት',
+      opt_subject_title: 'One Subject',
+      opt_subject_desc: 'በመረጡት ክፍል 1 የትምህርት ዓይነት ሙሉ',
+      opt_unit_tag: '1 ምዕራፍ',
+      opt_unit_title: 'One Unit',
+      opt_unit_desc: 'ለተመረጠ 1 ምዕራፍ (Unit) ብቻ',
+      opt_exam_tag: 'ማትሪክ 12',
+      opt_exam_title: 'Exam Prep Pass',
+      opt_exam_desc: 'የ12ኛ ክፍል Natural / Social ፈተናዎች',
+      opt_free_tag: 'ነፃ ሙከራ',
+      opt_free_title: 'Free Starter',
+      opt_free_desc: 'ምዕራፍ 1 ማስታወሻ፣ ቪዲዮ እና ጥያቄዎች',
+      etb_30d: 'ብር / 30 ቀን',
+      etb_once: 'ብር (አንዴ)',
+      payment_accounts_label: '💳 የክፍያ አካውንቶች (ይንኩና Copy ያድርጉ)',
+      telebirr_name: 'ቴሌብር (Telebirr)',
+      cbe_name: 'የኢትዮጵያ ንግድ ባንክ (CBE)',
+      boa_name: 'አቢሲኒያ ባንክ (Bank of Abyssinia)',
+      copy_btn: 'Copy',
+      copied_btn: 'ተቀድቷል ✓',
+      copied_toast: 'አካውንቱ ተቀድቷል: ',
+      guide_title: '🚀 ከከፈሉ በኋላ እንዴት ያስከፍታሉ?',
+      step_1: 'ከላይ ካሉት አካውንቶች በአንዱ ክፍያውን ይፈጽሙና የደረሰኝ ፎቶ (Screenshot) ያንሱ።',
+      step_2: 'መተግበሪያው ውስጥ <strong>Account → Upload Receipt</strong> በመግባት ደረሰኙን ይላኩ።',
+      step_3: 'አድሚኑ እንዳጸደቀው <strong>"🚀 Start Your Package"</strong> የሚለውን ቁልፍ ሲነኩ ፓኬጁ ይጀምራል!',
+      tg_support_btn: '📩 በቴሌግራም እርዳታ ያግኙ (@Ethioconcept_centerteam)',
+    },
+    en: {
+      brand_name: 'Ethio Concept Center',
+      brand_sub: 'Grades 9 – 12',
+      hero_pill: '🎉 LAUNCH DISCOUNT • LIMITED OFFER',
+      hero_title: 'Unlock All Lessons at Student-Friendly Prices',
+      hero_desc: 'Unit 1 is always free! Pick the best plan for your grade and study anywhere offline.',
+      select_grade_label: '1. Select Your Grade',
+      grade_9: 'Grade 9',
+      grade_10: 'Grade 10',
+      grade_11: 'Grade 11',
+      grade_12: 'Grade 12',
+      grade_note_tpl: '* A Grade {g} plan unlocks subjects strictly for Grade {g} only.',
+      select_period_label: '2. Choose Billing Duration',
+      period_weekly: 'Weekly',
+      period_monthly: 'Monthly',
+      period_yearly: 'Yearly',
+      days_7: '7 Days',
+      days_30: '30 Days',
+      days_365: '365 Days',
+      save_badge: '-33%',
+      popular_tag: '⭐ MOST POPULAR',
+      plan_full_title: 'Full Access',
+      plan_full_sub: 'All subjects, short notes, videos & practice exams',
+      plan_quiz_title: 'Questions Only',
+      plan_quiz_sub: 'Practice Mode, Unit Exams & step-by-step explanations',
+      plan_notes_title: 'Notes Only',
+      plan_notes_sub: 'Curriculum Short Note PDFs & formula sheets',
+      etb: 'ETB',
+      per_weekly: '/ 7 days',
+      per_monthly: '/ 30 days',
+      per_yearly: '/ 365 days',
+      yearly_savings: '💰 Save 389 ETB (~33%) vs 12 monthly payments (1,188 ETB)!',
+      f_all_subjects: '✓ All subjects inside your selected grade',
+      f_notes_videos: '✓ All Short Note PDFs & Video Lessons',
+      f_quizzes_offline: '✓ All Practice & Exam modes + Offline Downloads',
+      q_feat_1: '✓ Multiple Choice, True/False & Fill-in-the-Blank',
+      q_feat_2: '✓ Timed Exam Mode with detailed answer explanations',
+      n_feat_1: '✓ Complete unit-by-unit Short Note PDFs',
+      n_feat_2: '✓ Offline reading with Eye-Comfort Night Mode',
+      other_options_label: 'Flexible Add-On Packages',
+      opt_subject_tag: '1 Subject',
+      opt_subject_title: 'One Subject',
+      opt_subject_desc: 'Full access to 1 subject in your grade',
+      opt_unit_tag: '1 Unit',
+      opt_unit_title: 'One Unit',
+      opt_unit_desc: 'Single chapter/unit access only',
+      opt_exam_tag: 'Matric 12',
+      opt_exam_title: 'Exam Prep Pass',
+      opt_exam_desc: 'Grade 12 Natural / Social Entrance Bank',
+      opt_free_tag: 'Free Tier',
+      opt_free_title: 'Free Starter',
+      opt_free_desc: 'Unit 1 notes, sample video & quizzes',
+      etb_30d: 'ETB / 30d',
+      etb_once: 'ETB one-time',
+      payment_accounts_label: '💳 Payment Accounts (Tap to Copy)',
+      telebirr_name: 'Telebirr',
+      cbe_name: 'Commercial Bank of Ethiopia (CBE)',
+      boa_name: 'Bank of Abyssinia (BOA)',
+      copy_btn: 'Copy',
+      copied_btn: 'Copied ✓',
+      copied_toast: 'Copied account: ',
+      guide_title: '🚀 How to Activate After Payment',
+      step_1: 'Pay using Telebirr, CBE, or BOA above and take a screenshot of your receipt.',
+      step_2: 'In the app, open <strong>Account → Upload Receipt</strong> and submit the screenshot.',
+      step_3: 'Once approved, tap <strong>"🚀 Start Your Package"</strong> to start your timer!',
+      tg_support_btn: '📩 Need help? Chat on Telegram (@Ethioconcept_centerteam)',
+    },
+    om: {
+      brand_name: 'Ethio Concept Center',
+      brand_sub: 'Kutaa 9 – 12',
+      hero_pill: '🎉 HIR’ISA BANAINSAA • LAUNCH OFFER',
+      hero_title: 'Barumsa Keessan Gatii Madaalawaan Banaa',
+      hero_desc: 'Boqonnaan 1 (Unit 1) yeroo hunda bilisaa dha! Paakeejii kutaa keessanii filadhaatii bilisummaan qo’adhaa.',
+      select_grade_label: '1. Kutaa Keessan Filadhaa (Grade)',
+      grade_9: 'Kutaa 9',
+      grade_10: 'Kutaa 10',
+      grade_11: 'Kutaa 11',
+      grade_12: 'Kutaa 12',
+      grade_note_tpl: '* Paakeejiin Kutaa {g} gosa barnootaa Kutaa {g} keessa jiran qofa bana.',
+      select_period_label: '2. Yeroo Turtii Filadhaa',
+      period_weekly: 'Torban',
+      period_monthly: 'Ji’aa',
+      period_yearly: 'Waggaa',
+      days_7: 'Guyyaa 7',
+      days_30: 'Guyyaa 30',
+      days_365: 'Guyyaa 365',
+      save_badge: '-33%',
+      popular_tag: '⭐ FILATAMAA (MOST POPULAR)',
+      plan_full_title: 'Tajaajila Guutuu (Full Access)',
+      plan_full_sub: 'Barnoota hunda, yaadannoo, viidiyoo fi qormaata',
+      plan_quiz_title: 'Gaaffilee Qofa (Questions Only)',
+      plan_quiz_sub: 'Shaakala (Practice), Qormaata Boqonnaa fi ibsa deebii',
+      plan_notes_title: 'Yaadannoo Qofa (Notes Only)',
+      plan_notes_sub: 'Yaadannoo gabaabaa PDF fi foormulaawwan',
+      etb: 'ETB',
+      per_weekly: '/ Guyyaa 7',
+      per_monthly: '/ Guyyaa 30',
+      per_yearly: '/ Guyyaa 365',
+      yearly_savings: '💰 Paakeejii waggaatiin Birrii 389 (~33%) qusattu! (12 × 99 = 1,188 ETB ture)',
+      f_all_subjects: '✓ Gosa barnootaa kutaa filatame keessaa hunda',
+      f_notes_videos: '✓ Yaadannoo gabaabaa PDF fi Viidiyoowwan hunda',
+      f_quizzes_offline: '✓ Shaakala, Qormaata fi Offline buufachuu',
+      q_feat_1: '✓ Filannoo (MCQ), Dhugaa/Soba fi Bakka Duwwaa',
+      q_feat_2: '✓ Qormaata boqonnaa ibsa deebii guutuu waliin',
+      n_feat_1: '✓ PDF yaadannoo boqonnaa hunda',
+      n_feat_2: '✓ Interneetii malee (Offline) Night Mode tiin dubbisuu',
+      other_options_label: 'Filannoowwan Dabalataa (Flexible Options)',
+      opt_subject_tag: 'Barnoota 1',
+      opt_subject_title: 'One Subject',
+      opt_subject_desc: 'Gosa barnootaa 1 kutaa keessanii guutuu',
+      opt_unit_tag: 'Boqonnaa 1',
+      opt_unit_title: 'One Unit',
+      opt_unit_desc: 'Boqonnaa (Unit) 1 qofaaf',
+      opt_exam_tag: 'Maatirikii 12',
+      opt_exam_title: 'Exam Prep Pass',
+      opt_exam_desc: 'Qormaata Seensaa Kutaa 12 (Natural / Social)',
+      opt_free_tag: 'Bilisaa',
+      opt_free_title: 'Free Starter',
+      opt_free_desc: 'Yaadannoo, viidiyoo fi gaaffilee Boqonnaa 1',
+      etb_30d: 'ETB / Guyyaa 30',
+      etb_once: 'ETB (yeroo tokko)',
+      payment_accounts_label: '💳 Lakkoofsa Kaffaltii (Tuquun Copy Godhaa)',
+      telebirr_name: 'Telebirr',
+      cbe_name: 'Baankii Daldalaa Itoophiyaa (CBE)',
+      boa_name: 'Baankii Abisiiniyaa (BOA)',
+      copy_btn: 'Copy',
+      copied_btn: 'Koppii Ta’e ✓',
+      copied_toast: 'Lakkoofsi koppii ta’eera: ',
+      guide_title: '🚀 Erga Kaffaltanii Booda Akkamitti Bantan?',
+      step_1: 'Lakkoofsa armaan olii keessaa tokkoon kaffalaatii suuraa nagahee (Screenshot) kaafadhaa.',
+      step_2: 'App keessatti <strong>Account → Upload Receipt</strong> seenaatii nagahee ergaa.',
+      step_3: 'Admin yeroo mirkaneessu <strong>"🚀 Start Your Package"</strong> tuquun jalqabaa!',
+      tg_support_btn: '📩 Gargaarsaaf Telegram nu qunnamaa (@Ethioconcept_centerteam)',
+    },
+  };
+
+  let currentLang = 'am'; // Amharic Default
+  let currentTheme = 'light';
+  let currentGrade = 9;
+  let currentPeriod = 'monthly';
+
+  const params = new URLSearchParams(window.location.search);
+  const urlGrade = parseInt(params.get('grade') || '', 10);
+  if ([9, 10, 11, 12].includes(urlGrade)) currentGrade = urlGrade;
+
+  const urlTheme = params.get('theme');
+  if (urlTheme === 'dark' || urlTheme === 'light') {
+    currentTheme = urlTheme;
+  } else if (localStorage.getItem('ecc_price_theme')) {
+    currentTheme = localStorage.getItem('ecc_price_theme');
+  }
+
+  const savedLang = localStorage.getItem('ecc_price_lang');
+  if (savedLang && I18N[savedLang]) {
+    currentLang = savedLang;
+  }
+
+  function applyTheme(theme) {
+    currentTheme = theme;
+    document.documentElement.setAttribute('data-theme', theme);
+    document.getElementById('themeIcon').textContent = theme === 'dark' ? '☀️' : '🌙';
+    localStorage.setItem('ecc_price_theme', theme);
+  }
+
+  function applyLanguage(lang) {
+    if (!I18N[lang]) lang = 'am';
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    localStorage.setItem('ecc_price_lang', lang);
+
+    const dict = I18N[lang];
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      if (!dict[key]) return;
+      if (key.startsWith('step_')) {
+        el.innerHTML = dict[key];
+      } else {
+        el.textContent = dict[key];
+      }
+    });
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+
+    updateGradeUI();
+    updatePricingUI();
+  }
+
+  function updateGradeUI() {
+    document.querySelectorAll('.grade-pill').forEach((btn) => {
+      btn.classList.toggle('active', parseInt(btn.dataset.grade, 10) === currentGrade);
+    });
+    const dict = I18N[currentLang];
+    document.getElementById('gradeNote').textContent =
+      dict.grade_note_tpl.replace(/\{g\}/g, String(currentGrade));
+  }
+
+  function updatePricingUI() {
+    const dict = I18N[currentLang];
+    const perLabel = dict['per_' + currentPeriod];
+
+    document.querySelectorAll('.period-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.period === currentPeriod);
+    });
+
+    // Full Access
+    const full = PRICING.full[currentPeriod];
+    document.getElementById('fullOldPrice').textContent = `${full.old} ${dict.etb}`;
+    document.getElementById('fullNewPrice').textContent = String(full.price);
+    document.getElementById('fullPerLabel').textContent = perLabel;
+    document.getElementById('fullDiscountChip').textContent = full.discount;
+
+    const savingsEl = document.getElementById('fullSavingsNote');
+    savingsEl.textContent = currentPeriod === 'yearly' ? dict.yearly_savings : '';
+    savingsEl.style.display = currentPeriod === 'yearly' ? 'block' : 'none';
+
+    // Questions Only
+    const quiz = PRICING.questions[currentPeriod];
+    document.getElementById('quizOldPrice').textContent = `${quiz.old} ${dict.etb}`;
+    document.getElementById('quizNewPrice').textContent = String(quiz.price);
+    document.getElementById('quizPerLabel').textContent = perLabel;
+    document.getElementById('quizDiscountChip').textContent = quiz.discount;
+
+    // Notes Only
+    const notes = PRICING.notes[currentPeriod];
+    document.getElementById('notesOldPrice').textContent = `${notes.old} ${dict.etb}`;
+    document.getElementById('notesNewPrice').textContent = String(notes.price);
+    document.getElementById('notesPerLabel').textContent = perLabel;
+    document.getElementById('notesDiscountChip').textContent = notes.discount;
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+
+  function copyText(text, btn) {
+    const dict = I18N[currentLang];
+    const done = () => {
+      const original = dict.copy_btn;
+      btn.textContent = dict.copied_btn;
+      btn.classList.add('copied');
+      showToast(dict.copied_toast + text);
+      setTimeout(() => {
+        btn.textContent = I18N[currentLang].copy_btn;
+        btn.classList.remove('copied');
+      }, 1800);
+    };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, cb) {
+    const input = document.createElement('textarea');
+    input.value = text;
+    input.style.position = 'fixed';
+    input.style.opacity = '0';
+    document.body.appendChild(input);
+    input.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    document.body.removeChild(input);
+    cb();
+  }
+
+  // Event Listeners
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+  });
+
+  document.querySelectorAll('.lang-btn').forEach((btn) => {
+    btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
+  });
+
+  document.querySelectorAll('.grade-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentGrade = parseInt(btn.dataset.grade, 10);
+      updateGradeUI();
+    });
+  });
+
+  document.querySelectorAll('.period-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentPeriod = btn.dataset.period;
+      updatePricingUI();
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach((btn) => {
+    btn.addEventListener('click', () => copyText(btn.dataset.copy, btn));
+  });
+
+  // Init
+  applyTheme(currentTheme);
+  applyLanguage(currentLang);
+})();
+  </script>
+</body>
+</html>
